@@ -1,0 +1,64 @@
+.metric-card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.15);
+  display: grid;
+  gap: 0.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 35px 70px -20px rgba(15, 23, 42, 0.25);
+}
+
+.metric-card header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.metric-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.metric-card strong {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.metric-card__badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(16, 185, 129, 0.15);
+  color: #047857;
+}
+
+.metric-card__badge.negative {
+  background: rgba(248, 113, 113, 0.15);
+  color: #b91c1c;
+}
+
+.metric-card__spark {
+  height: 52px;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.12), rgba(99, 102, 241, 0.1));
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.metric-card__spark-line {
+  width: 120%;
+  height: 2px;
+  background: linear-gradient(90deg, #22d3ee, #6366f1, #f97316);
+  box-shadow: 0 0 0 10px rgba(59, 130, 246, 0.04);
+  transform: rotate(-2deg);
+}
